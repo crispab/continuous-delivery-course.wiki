@@ -26,6 +26,6 @@ and perform the following steps:
 
 Once complete, roughly 5 to 10 minutes, check that you are able to access the following URLs:
 * Jenkins: http://localhost:8080
-* GitLab: http://localhost:8050
 * Nexus: http://localhost:8081
+* GitLab: http://localhost:8050 (please retry to reload the page a few times if it does not appear immediately)
 * Our sample application: http://localhost:8090/customers
