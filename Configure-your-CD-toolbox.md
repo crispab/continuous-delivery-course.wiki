@@ -16,7 +16,7 @@ Now, standing in your cloned copy of this project, copy the source code from the
     cd ~/cd-course-sample/
     mvn clean
     git init
-    git remote add origin ssh://git@127.0.0.1:522/magnus/cd-course.git
+    git remote add origin ssh://git@127.0.0.1:522/developer/cd-course-sample.git
     git add .
     git commit -m "Initial commit"
     git push -u origin master
