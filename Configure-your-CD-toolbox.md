@@ -5,3 +5,11 @@ In order to build the sample project in Jenkins, you need to do some initial con
 1. Goto the GitLab start page, http://localhost:8050, and set the admin password `gitlab4u`
 1. Register a new user named `developer` with password `developer`
 1. Create a new, private, repository named `cd-course-sample`
+
+# Push initial commit
+Now, standing in your cloned copy of this project, copy the source code from the tag `1-initial-commit` to a separate location and push it to the GitLab repository `cd-course-sample`:
+     
+    git checkout tags/1-initial-commit
+    mkdir ~/cd-course-sample/
+    cp -r code/* ~/cd-course-sample/
+    
