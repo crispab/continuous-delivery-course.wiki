@@ -7,7 +7,7 @@ In order to build the sample project in Jenkins, you need to do some initial con
 1. Create a new, private, repository named `cd-course-sample`
 1. Create an SSH key pair on your host (`ssh-keygen -t rsa -N """`) and add the public SSH key your GitLab account 
 
-# Push initial commit
+# Push initial commit to GitLab
 Now, standing in your cloned copy of this project, copy the source code from the tag `1-initial-commit` to a separate location and push it to the GitLab repository `cd-course-sample`:
      
     git checkout tags/1-initial-commit
