@@ -7,9 +7,13 @@ accordingly
 # Prerequisites
 
 You will need the following hardware/software in order to participate in this course
-   1. Computer/Laptop with at least 12 GB of RAM
-   1. JDK 8
-   1. Git
-   1. Maven 3
-   1. Docker Community Edition (version at least 17.06) and Docker Compose (version at least 14.0)
-   1. (Optionally) your favorite IDE
+* Computer/Laptop with at least 12 GB of RAM
+* JDK 8
+* Git
+* Maven 3
+* Docker Community Edition (version at least 17.06) and Docker Compose (version at least 14.0)
+* (Optionally) your favorite IDE
+
+In order to check whether you have everything in place, please perform the following steps:
+1. Clone this git repo   
+
