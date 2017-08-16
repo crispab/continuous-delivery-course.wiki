@@ -24,7 +24,7 @@ and perform the following steps:
     mvn clean install
     mvn spring-boot:run
 
-Once complete, depending on your bandwidth (~10 min), check that you are able to access the following URLs:
+Once complete, roughly 5 minutes, check that you are able to access the following URLs:
 * Jenkins: http://localhost:8080
 * GitLab: http://localhost:8050
 * Nexus: http://localhost:8081
