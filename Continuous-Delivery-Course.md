@@ -18,8 +18,14 @@ In order to assure that you have everything in place to participate in this cour
 and perform the following steps:
 
     git clone https://github.com/crispab/continuous-delivery-course.git
-    cd continuous-delivery-course/code
+    cd continuous-delivery-course/tools
+    docker-compose up -d
+    cd ../code
     mvn clean install
+    mvn spring-boot:run
 
-   
-
+Finally, check that you are able to access the following URLs:
+* Jenkins: http://localhost:8080
+* GitLab: http://localhost:8050
+* Nexus: http://localhost:8081
+* Our sample application: http://localhost:8090/customers
