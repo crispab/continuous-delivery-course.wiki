@@ -7,7 +7,7 @@ for the sample project and associated tools.
 # Prerequisites
 
 You will need the following hardware/software in order to participate in this course
-* Computer/Laptop with at least 12 GB of RAM
+* Computer/Laptop with at least 12 GB of RAM and X GB of disk space
 * JDK 8
 * Git
 * Maven 3
