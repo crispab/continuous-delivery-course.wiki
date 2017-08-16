@@ -1,2 +1,2 @@
 1. [[Introduction|Introduction]]
-+ [[Configure your CD toolbox|Configure your CD toolbox]]
+1. [[Configure your CD toolbox|Configure your CD toolbox]]
