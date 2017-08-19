@@ -41,7 +41,7 @@ git push -u origin master
   </mirror>
 </mirrors>
 ```
-1. Verify that the same settings is applied in Jenkins as well:
+1. Verify that the same settings is applied in your Jenkins box as well:
 
 ```
 docker exec -it jenkins bash
