@@ -1,4 +1,4 @@
-``In order to build the sample project in Jenkins, you need to do some initial configuration of your tools as well as your local development environment.
+In order to build the sample project in Jenkins, you need to do some initial configuration of your tools as well as your local development environment.
 
 # Create a new repository in GitLab
 
@@ -29,12 +29,12 @@ Now, standing in your cloned copy of this project, copy the source code from the
 # Integrate with Nexus
 1. Update your local settings.xml (`~/.m2/repository/settings.xml`) with the new mirror:
 
-   ` <mirrors>`
-      `<mirror>`
-        `<id>central</id>`
-          `<name>central</name>`
-          `<url>http://localhost:8081/repository/maven-group/</url>`
-          `<mirrorOf>*</mirrorOf>`
-      `</mirror>`
-    `</mirrors>`
+` <mirrors>`
+  `<mirror>`
+    `<id>central</id>`
+    `<name>central</name>`
+    `<url>http://localhost:8081/repository/maven-group/</url>`
+    `<mirrorOf>*</mirrorOf>`
+  `</mirror>`
+`</mirrors>`
 
