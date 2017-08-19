@@ -10,7 +10,7 @@ In order to build the sample project in Jenkins, you need to do some initial con
 # Push initial commit to GitLab
 Now, standing in your cloned copy of this project, copy the source code from the tag `1-initial-commit` to a separate location and push it to the GitLab repository `cd-course-sample`:
 
-```bash     
+```sh     
 git checkout tags/1-initial-commit
 mkdir ~/cd-course-sample/
 cp -r code/* ~/cd-course-sample/
