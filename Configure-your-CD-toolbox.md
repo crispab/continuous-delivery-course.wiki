@@ -20,3 +20,7 @@ Now, standing in your cloned copy of this project, copy the source code from the
     git add .
     git commit -m "Initial commit"
     git push -u origin master
+
+# Configure Nexus and integrate with local environment and Jenkins
+
+  
