@@ -44,7 +44,7 @@ git push -u origin master
 1. Verify that the same settings is applied in Jenkins as well:
 
 ```
-docker exec it jenkins bash
+docker exec -it jenkins bash
 cat /etc/maven/settings.xml
 exit
 ```
