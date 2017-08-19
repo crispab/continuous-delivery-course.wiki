@@ -29,12 +29,12 @@ Now, standing in your cloned copy of this project, copy the source code from the
 # Integrate with Nexus
 1. Update your local settings.xml (`~/.m2/repository/settings.xml`) with the new mirror:
 
-    <mirrors>
+    `<mirrors>
       <mirror>
-    `<id>central</id>`
-    `<name>central</name>`
-    `<url>http://localhost:8081/repository/maven-group/</url>`
-    `<mirrorOf>*</mirrorOf>`
-  `</mirror>`
-`</mirrors>`
+    <id>central</id>
+    <name>central</name>
+    <url>http://localhost:8081/repository/maven-group/</url>
+    <mirrorOf>*</mirrorOf>
+  </mirror>
+</mirrors>`
 
