@@ -25,4 +25,9 @@ Now, standing in your cloned copy of this project, copy the source code from the
 
 # Integrate with Nexus
 
+1. Goto http://localhost:8081, login using `admin` and `admin123`
+1. Create a new repository, using recipe `maven2(group)` and name `maven-group`
+1. Add the repositories `maven-central`, `maven-snapshots`, and `maven-releases`
+
+ 
   
