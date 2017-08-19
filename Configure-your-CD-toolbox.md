@@ -41,6 +41,12 @@ git push -u origin master
   </mirror>
 </mirrors>
 ```
+1. Test to build locally with Nexus as the mirror
+```
+rm -rf ~/.m2/repository/org/springframework
+mvn clean install
+```
+
 1. Verify that the same settings is applied in your Jenkins box as well:
 
 ```
