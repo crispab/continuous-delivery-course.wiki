@@ -9,17 +9,19 @@ In order to build the sample project in Jenkins, you need to do some initial con
 
 # Push initial commit to GitLab
 Now, standing in your cloned copy of this project, copy the source code from the tag `1-initial-commit` to a separate location and push it to the GitLab repository `cd-course-sample`:
-     
-    git checkout tags/1-initial-commit
-    mkdir ~/cd-course-sample/
-    cp -r code/* ~/cd-course-sample/
-    cd ~/cd-course-sample/
-    mvn clean
-    git init
-    git remote add origin ssh://git@127.0.0.1:522/developer/cd-course-sample.git
-    git add .
-    git commit -m "Initial commit"
-    git push -u origin master
+
+```     
+git checkout tags/1-initial-commit
+mkdir ~/cd-course-sample/
+cp -r code/* ~/cd-course-sample/
+cd ~/cd-course-sample/
+mvn clean
+git init
+git remote add origin ssh://git@127.0.0.1:522/developer/cd-course-sample.git
+git add .
+git commit -m "Initial commit"
+git push -u origin master
+```
 
 # Configure Nexus
 1. Goto http://localhost:8081, login using `admin` and `admin123`
