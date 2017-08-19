@@ -22,12 +22,18 @@ Now, standing in your cloned copy of this project, copy the source code from the
     git push -u origin master
 
 # Configure Nexus
-
-# Integrate with Nexus
-
 1. Goto http://localhost:8081, login using `admin` and `admin123`
 1. Create a new repository, using recipe `maven2(group)` and name `maven-group`
 1. Add the repositories `maven-central`, `maven-snapshots`, and `maven-releases`
 
- 
-  
+# Integrate with Nexus
+1. Update your local settings.xml (`~/.m2/repository/settings.xml`) with the new mirror:
+    <mirrors>
+      <mirror>
+        <id>central</id>
+          <name>central</name>
+          <url>http://localhost:8081/repository/maven-group/</url>
+          <mirrorOf>*</mirrorOf>
+      </mirror>
+    </mirrors>
+
