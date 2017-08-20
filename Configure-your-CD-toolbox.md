@@ -24,6 +24,9 @@ git add .
 git commit -m "Initial commit"
 git push -u origin master
 ```
+# Configure Jenkins
+1. Goto Jenkins (http://localhost:8080) and set initial admin password (found in tools/jenkins-data/secrets/initialAdminPassword)
+
 # Integrate Jenkins with GitLab
 Add the GitLab host as a "knonw host" to Jenkins and then generate an SSH key pair in 
 Jenkins. Finally, add the public key to your account in GitLab:
