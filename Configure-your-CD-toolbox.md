@@ -22,6 +22,8 @@ git add .
 git commit -m "Initial commit"
 git push -u origin master
 ```
+# Integrate Jenkins with GitLab
+
 
 # Configure Nexus
 1. Goto http://localhost:8081, login using `admin` and `admin123`
@@ -54,4 +56,4 @@ docker exec -it jenkins bash
 cat /etc/maven/settings.xml
 exit
 ```
-# Integrate Jenkins build with Nexus
+
