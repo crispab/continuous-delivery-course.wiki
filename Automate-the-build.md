@@ -13,7 +13,7 @@
   * Select "Build when change is pushed to GitLab"
   * In "Advanced..."
     * Generate a secret token, then click on "Save"
-    * Allow only push the branch "master" to trigger a build
+    * In "Filter branches by name", only allow the branch `master` to trigger a build
 
 In GitLab:
 1. 
