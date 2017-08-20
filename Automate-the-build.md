@@ -3,6 +3,6 @@
 * Source Code Management: 
   * Git repo: `ssh://git@gitlab:22/developer/cd-course-sample.git`
   * Repository browser: select gitlab and URL as `http://localhost:8050/developer/cd-course-sample`
-* Build: add "Invoke top-level maven targets": `mvn clean install`
+* Build: add "Invoke top-level maven targets": `mvn clean install -U`
 1. Save, and click "Build Now"
 
