@@ -50,7 +50,7 @@ mvn clean install
 ```
 
 # Integrate Jenkins with Nexus
-1. Verify that the same mirror settings is applied in your Jenkins box as well:
+Verify that the same mirror settings is applied in your Jenkins box as well:
 
 ```
 docker exec -it jenkins bash
