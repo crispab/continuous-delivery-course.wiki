@@ -54,4 +54,4 @@ docker exec -it jenkins bash
 cat /etc/maven/settings.xml
 exit
 ```
-#Integrate Jenkins build with Nexus
+# Integrate Jenkins build with Nexus
