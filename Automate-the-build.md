@@ -7,3 +7,13 @@
 * Post-build Actions: Add "Publish JUnit test report" where Test report XMLs is `target/surefire-reports/*.xml`
 2. Save, and click "Build Now". You should now enjoy a successful build and a generated test report.
 
+# Automate the build
+1. Goto Manage Jenkins/Manage Plugins and install GitLab Plugin (choose to install without restart)
+1. Goto job 1-build and, under Build Triggers:
+  * Select "Build when change is pushed to GitLab"
+  * In "Advanced..."
+    * Generate a secret token, then click on "Save"
+    * Allow only push the branch "master" to trigger a build
+
+In GitLab:
+1. 
