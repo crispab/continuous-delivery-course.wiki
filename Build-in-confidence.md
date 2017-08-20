@@ -1,2 +1,2 @@
-In order to keep the confidence and the code quality high, we need to automate the testing part
-as much as we can. 
+In order to keep the confidence and the code quality high, we need fast feedback that tells us when
+we break existing functionality. One way is to write test code concurrently with the production code.
