@@ -27,7 +27,7 @@ git push -u origin master
 # Configure Jenkins
 1. Goto Jenkins (http://localhost:8080) and set initial admin password (found in tools/jenkins-data/secrets/initialAdminPassword)
 1. Select "Install suggested plugins" (then wait for a few minutes for the plugins to be installed)
-1. Crete a user, `developer`, password `jenkins4u`
+1. Crete a user, `developer`, password `developer`
 
 
 # Integrate Jenkins with GitLab
