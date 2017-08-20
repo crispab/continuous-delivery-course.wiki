@@ -16,4 +16,5 @@
     * In "Filter branches by name", only allow the branch `master` to trigger a build
 
 In GitLab:
-1. 
+1. Goto the project cd-course-sample and select "Settings/Integrations"
+1. Set URL to http://jenkins:8080/project/1-build, the secret token from Jenkins, no SSL verification
