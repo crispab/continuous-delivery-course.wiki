@@ -28,7 +28,7 @@ git push -u origin master
 1. Create a new repository, using recipe `maven2(group)` and name `maven-group`
 1. Add the repositories `maven-central`, `maven-snapshots`, and `maven-releases`
 
-# Integrate with Nexus
+# Integrate local build with Nexus
 1. Update your local settings.xml (`~/.m2/repository/settings.xml`) with the new mirror:
 
 ```xml
@@ -54,4 +54,4 @@ docker exec -it jenkins bash
 cat /etc/maven/settings.xml
 exit
 ```
-
+#Integrate Jenkins build with Nexus
