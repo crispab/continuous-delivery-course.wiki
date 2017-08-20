@@ -8,6 +8,7 @@
 2. Save, and click "Build Now". You should now enjoy a successful build and a generated test report.
 
 # Automate the build
+In Jenkins:
 1. Goto Manage Jenkins/Manage Plugins/Available and install GitLab Plugin (choose to install without restart)
 1. Goto job 1-build and, under Build Triggers:
   * Select "Build when change is pushed to GitLab"
