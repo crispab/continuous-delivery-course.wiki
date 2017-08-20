@@ -26,7 +26,7 @@ git push -u origin master
 ```
 # Integrate Jenkins with GitLab
 Add the GitLab host as a "knonw host" to Jenkins and then generate an SSH key pair in 
-Jenkins. Finally, add the public key to the GitLab project:
+Jenkins. Finally, add the public key to your account in GitLab:
 
 ```
 docker exec -it jenkins bash
