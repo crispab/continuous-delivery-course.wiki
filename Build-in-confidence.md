@@ -3,4 +3,4 @@ we break existing functionality. One way is to write test code concurrently with
 and let Jenkins execute the tests as a part of the build. One particular type of tests is
 really valuable, so-called acceptance tests. These tests are typically written in a business-friendly
 format and helps the PO, testers, and developers to agree upon the acceptance criteria for when a story is
-considered as done.
+considered to be done.
