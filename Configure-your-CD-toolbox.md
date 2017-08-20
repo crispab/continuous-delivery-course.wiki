@@ -31,7 +31,7 @@ Jenkins. Finally, add the public key to the GitLab project:
 ```
 docker exec -it jenkins bash
 ssh-keygen -t rsa -N "" -f /var/jenkins_home/.ssh/id_rsa
-ssh-keyscan -t rsa gitlab -f > ~/.ssh/known_hosts
+ssh-keyscan -t rsa gitlab > ~/.ssh/known_hosts
 cat ~/.ssh/id_rsa.public
 (copy the contents and add as an SSH key in GitLab)
 ```
