@@ -45,7 +45,7 @@ git push -u origin master
   </mirror>
 </mirrors>
 ```
-1. Test to build locally with Nexus as the mirror
+2. Test to build locally with Nexus as the mirror
 ```
 rm -rf ~/.m2/repository/org/springframework
 mvn clean install
