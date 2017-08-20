@@ -47,7 +47,7 @@ rm -rf ~/.m2/repository/org/springframework
 mvn clean install
 ```
 
-1. Verify that the same settings is applied in your Jenkins box as well:
+1. Verify that the same mirror settings is applied in your Jenkins box as well:
 
 ```
 docker exec -it jenkins bash
