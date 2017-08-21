@@ -3,7 +3,7 @@ In a typical continuous delivery setup, you build a release candidate for each c
 2. Replace the "Invoke top-level Maven targets" action with an "Execute shell" action with the following content
 ```
 git checkout -b ${MAJOR_VERSION}.${BUILD_NUMBER} 
-mvn clean install 
-mvn deploy
+mvn versions:set -DnewVersion=${MAJOR_VERSION}.${BUILD_NUMBER}
+mvn clean deploy
 git push -u origin ${MAJOR_VERSION}.${BUILD_NUMBER}
 ```
