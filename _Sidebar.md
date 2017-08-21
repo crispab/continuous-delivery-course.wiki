@@ -2,3 +2,4 @@
 1. [[Configure your CD toolbox|Configure your CD toolbox]]
 1. [[Automate the build|Automate the build]]
 1. [[Automate the release|Automate the release]]
+1. [[Add acceptance tests|Add acceptance tests]]
