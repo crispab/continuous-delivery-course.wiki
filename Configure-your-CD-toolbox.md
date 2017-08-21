@@ -60,13 +60,6 @@ cat ~/.ssh/id_rsa.public
   </mirror>
 </mirrors>
 ```
-2. Test to build locally with Nexus as the mirror
-```
-rm -rf ~/.m2/repository/org/springframework
-mvn clean install
-```
-
-# Integrate Jenkins with Nexus
 1. In the `pom.xml`, add the distribution management information:
 
 ```xml
@@ -89,6 +82,13 @@ git commit -m "Add distribution management information"
 git push origin
 ```
 
+2. Test to build locally with Nexus as the mirror
+```
+rm -rf ~/.m2/repository/org/springframework
+mvn clean install
+```
+
+# Integrate Jenkins with Nexus
 1. Add user `jenkins` and email `jenkins@domain.com` to the Global Git configuration under "Managed Jenkins/Configure System/Git plugin"
 1. Verify that the same mirror settings is applied in your Jenkins box as well, in addition
 to having credentials for pushing to the repositories:
