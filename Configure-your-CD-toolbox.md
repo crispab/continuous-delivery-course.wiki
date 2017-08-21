@@ -67,7 +67,8 @@ mvn clean install
 ```
 
 # Integrate Jenkins with Nexus
-Verify that the same mirror settings is applied in your Jenkins box as well, in addition
+1. Add user `jenkins` and email `jenkins@domain.com` to the Global Git configuration under "Managed Jenkins/Configure System"
+1. Verify that the same mirror settings is applied in your Jenkins box as well, in addition
 to having credentials for pushing to the repositories:
 
 ```
@@ -76,5 +77,4 @@ cat /etc/maven/settings.xml
 exit
 ```
 
-Next, add user `jenkins` and email `jenkins@domain.com` to the Global Git configuration under "Managed Jenkins/Configure System"
 
