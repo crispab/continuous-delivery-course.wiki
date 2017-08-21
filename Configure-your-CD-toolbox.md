@@ -67,6 +67,21 @@ mvn clean install
 ```
 
 # Integrate Jenkins with Nexus
+1. In the `pom.xml`, add the distribution management information:
+
+```xml
+<distributionManagement>
+  <snapshotRepository>
+    <id>nexus-snapshots</id>
+    <url>http://nexus:8081/repository/maven-snapshots/</url>
+  </snapshotRepository>
+  <repository>
+    <id>nexus-releases</id>
+    <url>http://nexus:8081/repository/maven-releases/</url>
+  </repository>
+</distributionManagement>
+``` 
+
 1. Add user `jenkins` and email `jenkins@domain.com` to the Global Git configuration under "Managed Jenkins/Configure System/Git plugin"
 1. Verify that the same mirror settings is applied in your Jenkins box as well, in addition
 to having credentials for pushing to the repositories:
