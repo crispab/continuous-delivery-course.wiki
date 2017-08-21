@@ -81,6 +81,13 @@ mvn clean install
   </repository>
 </distributionManagement>
 ``` 
+1. Push the changes to GitLab:
+
+```
+git add pom.xml
+git commit -m "Add distribution management information"
+git push origin
+```
 
 1. Add user `jenkins` and email `jenkins@domain.com` to the Global Git configuration under "Managed Jenkins/Configure System/Git plugin"
 1. Verify that the same mirror settings is applied in your Jenkins box as well, in addition
