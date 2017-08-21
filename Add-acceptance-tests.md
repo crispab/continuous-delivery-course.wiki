@@ -4,5 +4,23 @@ One particular type of tests is really valuable, so-called acceptance tests. The
 
 In this course, we are going to use Cucumber as the tool for implementing acceptance criteria. So, in the `pom.xml`, add the following dependencies:
 
-```
+```xml
+<dependency>
+  <groupId>info.cukes</groupId>
+  <artifactId>cucumber-java</artifactId>
+  <version>1.2.5</version>
+  <scope>test</scope>
+</dependency>
+<dependency>
+  <groupId>info.cukes</groupId>
+  <artifactId>cucumber-junit</artifactId>
+  <version>1.2.5</version>
+  <scope>test</scope>
+</dependency>
+<dependency>
+  <groupId>info.cukes</groupId>
+  <artifactId>cucumber-spring</artifactId>
+  <version>1.2.5</version>
+  <scope>test</scope>
+</dependency>
 ``` 
