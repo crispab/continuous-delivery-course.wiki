@@ -76,3 +76,5 @@ cat /etc/maven/settings.xml
 exit
 ```
 
+Next, add user `jenkins` and email `jenkins@domain.com` to the Global Git configuration under "Managed Jenkins/Configure System"
+
