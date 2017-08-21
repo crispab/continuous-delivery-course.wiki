@@ -4,6 +4,7 @@ In a typical continuous delivery setup, you build a release candidate for each c
 ```
 git checkout -b ${MAJOR_VERSION}.${BUILD_NUMBER} 
 mvn versions:set -DnewVersion=${MAJOR_VERSION}.${BUILD_NUMBER}
-mvn clean deploy 
+mvn clean deploy -DskipTests
+git commit -a -m "${MAJOR_VERSION}.${BUILD_NUMBER}"
 git push -u origin ${MAJOR_VERSION}.${BUILD_NUMBER}
 ```
