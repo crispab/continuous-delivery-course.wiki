@@ -17,12 +17,15 @@ You will need the following hardware/software in order to participate in this co
 In order to assure that you have everything in place to participate in this course, open a command shell
 and perform the following steps:
 
-    git clone https://github.com/crispab/continuous-delivery-course.git
-    cd continuous-delivery-course/tools
-    docker-compose up -d
-    cd ../code
-    mvn clean install
-    mvn spring-boot:run
+```
+git clone https://github.com/crispab/continuous-delivery-course.git
+cd continuous-delivery-course/tools
+git checkout 1-local-build
+docker-compose up -d
+cd ../code
+mvn clean install
+mvn spring-boot:run
+```
 
 Once complete, roughly 5 to 10 minutes, check that you are able to access the following URLs:
 * Jenkins: http://localhost:8080
