@@ -27,7 +27,7 @@ mvn clean install
 mvn spring-boot:run
 ```
 
-Once complete, roughly 5 to 10 minutes, check that you are able to access the following URLs:
+Once all tools have been started (use `docker ps`), roughly 5 to 10 minutes, got the following URLs:
 * Jenkins: http://localhost:8080
 * Nexus: http://localhost:8081
 * GitLab: http://localhost:8050 (please retry to reload the page a few times if it does not appear immediately)
