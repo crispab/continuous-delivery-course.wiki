@@ -31,6 +31,7 @@ git push -u origin master
 1. Goto Jenkins (http://localhost:8080) and set initial admin password (found in your host at `tools/jenkins-data/secrets/initialAdminPassword`)
 1. Select "Install suggested plugins" (then wait for a few minutes for the plugins to be installed)
 1. Create a user, `developer`, password `developer`
+1. You may now, optionally, install the "Green Balls" plugin, since green balls are better than blue :-)
 
 # Integrate Jenkins with GitLab
 Add the GitLab host as a "knonw host" to Jenkins and then generate an SSH key pair in 
