@@ -5,6 +5,7 @@ One particular type of tests is really valuable, so-called acceptance tests. The
 In this course, we are going to use Cucumber as the tool for implementing acceptance criteria. So, push the source code from the tag named `3-add-acceptance-tests`:
 
 ```
+cd continuous-delivery-course/
 git checkout tags/3-add-acceptance-tests
 rm -rf ~/cd-course-sample/src/*
 cp -r code/* ~/cd-course-sample/
