@@ -1,4 +1,4 @@
-# Create your first Jenkins job
+# Create your first Jenkins project
 1. Create a freestyle job, `1-build`, with the following settings:
 * Source Code Management: 
   * Git repo: `ssh://git@gitlab:22/developer/cd-course-sample.git`
