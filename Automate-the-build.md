@@ -21,4 +21,4 @@ In GitLab:
 1. Goto the project cd-course-sample and select "Settings/Integrations"
 1. Set URL to http://jenkins:8080/project/1-build, the secret token from Jenkins, no SSL verification
 1. Choose "Add webhook" and then test the trigger by clicking on "Test"
-1. You should now see a new build in Jenkins with a description "Started ​by ​GitLab ​push ​by ​Developer"
+1. You should now see a new build in Jenkins with a description "Started ​by ​GitLab ​push ​by ​Developer" (and where the ball now should turn green instead of blue)
