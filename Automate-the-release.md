@@ -10,7 +10,7 @@ git commit -a -m "${MAJOR_VERSION}.${BUILD_NUMBER}"
 git push -u origin ${MAJOR_VERSION}.${BUILD_NUMBER}
 ```
 
-3. Test the whole chain by pushing an empty commit:
+3. Test the whole chain, from commit to release, by pushing an empty commit:
 ```
 cd ~/cd-course-sample/
 git commit --allow-empty
