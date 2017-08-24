@@ -10,6 +10,7 @@
 # Automate the build
 In Jenkins:
 1. Goto Manage Jenkins/Manage Plugins/Available and install GitLab Plugin (choose to install without restart)
+1. You may now, optionally, install the "Green Balls" plugin as well, since green balls are better than blue ones :-)
 1. Goto job 1-build and, under Build Triggers:
   * Select "Build when change is pushed to GitLab"
   * In "Advanced..."
