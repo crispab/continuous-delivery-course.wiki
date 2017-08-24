@@ -11,7 +11,7 @@ rm -rf ~/cd-course-sample/src/*
 cp -r code/* ~/cd-course-sample/
 cd ~/cd-course-sample/
 mvn clean
-git add .
+git add pom.xml src
 git commit -m "Add acceptance tests"
 git push origin master
 ```
