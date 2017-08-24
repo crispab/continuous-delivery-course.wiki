@@ -19,6 +19,8 @@ git push origin master
 
 # Add test report and living documentation
 
-In order to view the test result in Jenkins, install the Jenkins plugin "Cucumber reports"
-In addition, in order to browse the acceptance tests in Jenkins, install the plugin "Cucumber Living Documentation Plugin"
-Now, trigger another build, and you will see both the test report and documentation for the acceptance tests
+In order to view the tests and the result in Jenkins:
+
+1. Install the Jenkins plugins "Cucumber reports" and "Cucumber Living Documentation Plugin":
+1. Goto the job `1-build` and add "Cucumber reports" and "Living documentation" in the "Post-build Action" section 
+1. Now, trigger another build, and you should see both the test report and documentation
