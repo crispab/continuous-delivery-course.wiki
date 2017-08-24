@@ -17,4 +17,4 @@ git commit --allow-empty
 git push origin master
 ```
 
-4. You should now find the release in Nexus within the maven-releases repository.
+4. You should now find the release in Nexus within the maven-releases repository at http://localhost:8081/#browse/browse/assets:maven-releases
