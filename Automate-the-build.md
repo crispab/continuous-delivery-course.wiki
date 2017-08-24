@@ -14,9 +14,9 @@ In Jenkins:
 1. Goto job 1-build and, under Build Triggers:
   * Select "Build when change is pushed to GitLab"
   * In "Advanced..."
-    * Generate a secret token, then click on "Save"
     * In "Filter branches by name", only allow the branch `master` to trigger a build
-
+    * Generate a secret token, copy the token, then click on "Save"
+    
 In GitLab:
 1. Goto the project cd-course-sample and select "Settings/Integrations"
 1. Set URL to http://jenkins:8080/project/1-build, the secret token from Jenkins, no SSL verification
