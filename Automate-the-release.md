@@ -5,7 +5,7 @@ So, in Jenkins:
 ```
 git checkout -b ${MAJOR_VERSION}.${BUILD_NUMBER} 
 mvn versions:set -DnewVersion=${MAJOR_VERSION}.${BUILD_NUMBER}
-mvn clean deploy -DskipTests
+mvn clean deploy
 git commit -a -m "${MAJOR_VERSION}.${BUILD_NUMBER}"
 git push -u origin ${MAJOR_VERSION}.${BUILD_NUMBER}
 ```
