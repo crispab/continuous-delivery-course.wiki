@@ -15,4 +15,10 @@ mvn clean
 git add pom.xml src
 git commit -m "Add acceptance tests"
 git push origin master
-```
+``` 
+
+# Add test report and living documentation
+
+In order to view the test result in Jenkins, install the Jenkins plugin "Cucumber reports"
+In addition, in order to browse the acceptance tests in Jenkins, install the plugin "Cucumber Living Documentation Plugin"
+Now, trigger another build, and you will see both the test report and documentation for the acceptance tests
