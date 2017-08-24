@@ -10,11 +10,12 @@ In order to build the sample project in Jenkins, you need to do some initial con
 1. Create an SSH key pair on your host (`ssh-keygen -t rsa -N """`) and add the public SSH key your GitLab account 
 
 ## Push initial commit to GitLab
-Now, standing in your cloned copy of this project, copy the source code from the tag `1-local-build` to a separate location and push it to the GitLab repository `cd-course-sample`:
+Now, standing in your cloned copy of this project, `continuous-delivery-course`, copy the source code from the tag `1-local-build` to a separate location and push it to the GitLab repository `cd-course-sample`:
 
 ```     
-git checkout tags/1-initial-commit
-mkdir ~/cd-course-sample/
+git checkout tags/1-local-build
+mkdir -p ~/cd-course-sample/
+rm -rf ~/cd-course-sample/*
 cp -r code/* ~/cd-course-sample/
 cd ~/cd-course-sample/
 mvn clean
@@ -24,6 +25,8 @@ git add .
 git commit -m "Initial commit"
 git push -u origin master
 ```
+(When issuing the last command, you will be asked to add the GitLab host to your list of known hosts. Answer "yes") 
+
 # Configure Jenkins
 1. Goto Jenkins (http://localhost:8080) and set initial admin password (found in tools/jenkins-data/secrets/initialAdminPassword)
 1. Select "Install suggested plugins" (then wait for a few minutes for the plugins to be installed)
