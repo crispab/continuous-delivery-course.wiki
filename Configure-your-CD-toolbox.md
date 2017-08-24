@@ -28,7 +28,7 @@ git push -u origin master
 (When issuing the last command, you will be asked to add the `127.0.0.1:522` to your list of known hosts. Answer "yes") 
 
 # Configure Jenkins
-1. Goto Jenkins (http://localhost:8080) and set initial admin password (found in tools/jenkins-data/secrets/initialAdminPassword)
+1. Goto Jenkins (http://localhost:8080) and set initial admin password (found in your host at `tools/jenkins-data/secrets/initialAdminPassword`)
 1. Select "Install suggested plugins" (then wait for a few minutes for the plugins to be installed)
 1. Create a user, `developer`, password `developer`
 
