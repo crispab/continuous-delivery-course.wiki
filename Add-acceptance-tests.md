@@ -3,7 +3,7 @@ In order to keep the confidence and high code quality, we need fast feedback tha
 One particular type of tests is really valuable, so-called acceptance tests. These tests are typically written in a business-friendly format and helps the PO, testers, and developers to agree upon the acceptance criteria for when a story is considered to be done. Also, the acceptance criteria tends to live longer than the system itself.
 
 # Implement acceptance test, using Cucumber
-In this course, we are going to use Cucumber as the tool for implementing acceptance criteria. So, push the source code from the tag named `3-add-acceptance-tests`:
+In this course, we are going to use Cucumber as the tool for implementing acceptance criteria. So, checkout the tag named `3-add-acceptance-tests`, replace the sample project contents, and finally push to GitLab:
 
 ```
 cd continuous-delivery-course/
