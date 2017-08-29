@@ -30,7 +30,6 @@ cd continuous-delivery-course/tools
 git checkout 1-local-build
 docker-compose up -d
 cd ../code
-mvn clean install
 mvn spring-boot:run
 ```
 
