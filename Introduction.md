@@ -14,6 +14,11 @@ You will need the following hardware/software in order to participate in this co
 * Docker Community Edition (version at least 17.06) and Docker Compose (version at least 14.0)
 * (Optionally) your favorite IDE
 
+## Windows
+
+* Git-2.14 or later (https://git-scm.com/download/win)
+
+
 In order to assure that you have everything in place to participate in this course, open a command shell
 and perform the following steps:
 
