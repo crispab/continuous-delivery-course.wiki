@@ -14,7 +14,7 @@ You will need the following hardware/software in order to participate in this co
 * Docker Community Edition (version at least 17.06) and Docker Compose (version at least 14.0)
 * (Optionally) your favorite IDE
 
-## Windows
+## Windows 10 Pro
 
 * JDK 8 (e.g. http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * Maven 3 (http://apache.mirrors.spacedump.net/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0-bin.zip)
