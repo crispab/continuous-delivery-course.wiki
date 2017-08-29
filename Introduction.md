@@ -17,7 +17,7 @@ You will need the following hardware/software in order to participate in this co
 ## Windows
 
 * Git-2.14 or later (https://git-scm.com/download/win)
-
+* Docker (https://docs.docker.com/docker-for-windows/install/#download-docker-for-windows)
 
 In order to assure that you have everything in place to participate in this course, open a command shell
 and perform the following steps:
