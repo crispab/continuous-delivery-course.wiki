@@ -16,6 +16,7 @@ You will need the following hardware/software in order to participate in this co
 
 ## Windows
 
+* JDK 8 (e.g. http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * Git-2.14 or later (https://git-scm.com/download/win)
 * Docker (https://docs.docker.com/docker-for-windows/install/#download-docker-for-windows)
 
