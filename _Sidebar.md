@@ -3,4 +3,4 @@
 1. [[Automate the build|Automate the build]]
 1. [[Automate the release|Automate the release]]
 1. [[Add acceptance tests|Add acceptance tests]]
-1. [[Automate the deployment procedure|Automate the deployment procedure]]
+1. [[Automate the deployment|Automate the deployment]]
