@@ -66,22 +66,13 @@ Finally, copy the contents of id_rsa.pub and add it as an SSH key to your GitLab
 </mirrors>
 ```
 
-
-
-1. Push the changes to GitLab:
-
-```
-git add pom.xml
-git commit -m "Add distribution management information"
-git push origin
-```
-
 2. Test to build locally with Nexus as the mirror
 ```
 rm -rf ~/.m2/repository/org/springframework
 mvn clean install
 ```
 # Integrate Jenkins with Nexus
+
 1. Add user `jenkins` and email `jenkins@domain.com` to the Global Git configuration under "Managed Jenkins/Configure System/Git plugin"
 1. Verify that the same mirror settings is applied in your Jenkins box as well, in addition
 to having credentials for pushing to the repositories:
@@ -90,6 +81,38 @@ to having credentials for pushing to the repositories:
 docker exec -it jenkins bash
 cat /etc/maven/settings.xml
 exit
+```
+
+1. In the pom.xml, add the distribution management information:
+````
+<distributionManagement>
+  <snapshotRepository>
+    <id>nexus-snapshots</id>
+    <url>http://nexus:8081/repository/maven-snapshots/</url>
+  </snapshotRepository>
+  <repository>
+    <id>nexus-releases</id>
+    <url>http://nexus:8081/repository/maven-releases/</url>
+  </repository>
+</distributionManagement>
+```
+
+1. Push the changes to GitLab:
+git add pom.xml
+git commit -m "Add distribution management information"
+git push origin
+
+
+
+
+
+
+1. Push the changes to GitLab:
+
+```
+git add pom.xml
+git commit -m "Add distribution management information"
+git push origin
 ```
 
 
