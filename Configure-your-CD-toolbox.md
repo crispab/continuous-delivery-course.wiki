@@ -27,6 +27,8 @@ git push -u origin master
 ```
 (When issuing the last command, you will be asked to add the `127.0.0.1:522` to your list of known hosts. Answer "yes") 
 
+To verify, goto http://localhost:8050/developer/cd-course-sample and check that the files indeed was added.
+
 # Configure Jenkins
 1. Goto Jenkins (http://localhost:8080) and set initial admin password (found in your host at `tools/jenkins-data/secrets/initialAdminPassword`)
 1. Select "Install suggested plugins" (then wait for a few minutes for the plugins to be installed)
