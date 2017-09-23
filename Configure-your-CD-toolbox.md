@@ -1,6 +1,6 @@
 In order to build the sample project in Jenkins, you need to do some initial configuration of your tools as well as your local development environment.
 
-# Integrate local build with GitLab
+# Add project to GitLab
 
 ## Create a new repository in GitLab
 
