@@ -14,7 +14,7 @@ Now, standing in your cloned copy of this project, `continuous-delivery-course`,
 
 ```     
 git checkout tags/1-local-build
-mkdir -p ~/cd-course-sample/
+mkdir ~/cd-course-sample/
 rm -rf ~/cd-course-sample/*
 cp -r code/* ~/cd-course-sample/
 cd ~/cd-course-sample/
