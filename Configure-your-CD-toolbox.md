@@ -99,16 +99,6 @@ exit
 ```
 
 1. Push the changes to GitLab:
-git add pom.xml
-git commit -m "Add distribution management information"
-git push origin
-
-
-
-
-
-
-1. Push the changes to GitLab:
 
 ```
 git add pom.xml
