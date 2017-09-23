@@ -7,7 +7,7 @@ In order to build the sample project in Jenkins, you need to do some initial con
 1. Goto the GitLab start page, http://localhost:8050, and set the admin password `developer`
 1. Register a new user named `developer` with password `developer`
 1. Create a new, private, project named `cd-course-sample`
-1. Create an SSH key pair on your host (`ssh-keygen -t rsa -N """`) and add the public SSH key your GitLab account 
+1. Create an SSH key pair on your host (`ssh-keygen -t rsa -N """`) and add the public SSH key to your GitLab account 
 
 ## Push initial commit to GitLab
 Now, standing in your cloned copy of this project, `continuous-delivery-course`, copy the source code from the tag `1-local-build` to a separate location and push it to the GitLab repository `cd-course-sample`:
