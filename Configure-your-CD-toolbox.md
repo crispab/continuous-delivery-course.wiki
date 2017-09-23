@@ -35,7 +35,7 @@ To verify, goto http://localhost:8050/developer/cd-course-sample and check that 
 1. Create a user, `developer`, password `developer`
 
 # Integrate Jenkins with GitLab
-Add the GitLab host as a "knonw host" to Jenkins and then generate an SSH key pair in 
+Add the GitLab host as a "known host" to Jenkins and then generate an SSH key pair in 
 Jenkins. Finally, add the public SSH key to your developer account in GitLab:
 
 ```
