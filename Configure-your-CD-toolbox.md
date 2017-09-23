@@ -84,7 +84,8 @@ exit
 ```
 
 1. In the pom.xml, add the distribution management information:
-````
+
+```xml
 <distributionManagement>
   <snapshotRepository>
     <id>nexus-snapshots</id>
