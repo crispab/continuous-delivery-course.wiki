@@ -43,7 +43,7 @@ docker exec -it jenkins bash
 ssh-keygen -t rsa -N "" -f /var/jenkins_home/.ssh/id_rsa
 ssh-keyscan -t rsa gitlab > ~/.ssh/known_hosts
 cat ~/.ssh/id_rsa.pub
-(now, copy the contents of id_rsa.pub and then add it as an SSH key in GitLab)
+(now, copy the contents of id_rsa.pub and then add it as an SSH key to your GitLab account under "Settings")
 ```
 
 
