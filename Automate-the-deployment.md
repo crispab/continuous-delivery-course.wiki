@@ -8,7 +8,6 @@ Deploying an application to a test environment, or any any environment for that 
 
 ```
 docker-compose stop jenkins
-docker-compose build jenkins
-docker-compose build test
+docker-compose build jenkins test
 docker-compose up -d jenkins test
 ``` 
