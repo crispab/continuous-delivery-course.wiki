@@ -7,6 +7,7 @@ Deploying an application to a test environment, or any any environment for that 
 ## Add Ansible to Jenkins
 
 ```
+git co <deploy-tag>
 docker-compose stop jenkins
 docker-compose build jenkins test
 docker-compose up -d jenkins test
