@@ -7,7 +7,7 @@ In this course, we are going to use Cucumber as the tool for implementing accept
 
 ```
 cd continuous-delivery-course/
-git checkout tags/3-add-acceptance-tests
+git checkout 3-add-acceptance-tests
 rm -rf ~/cd-course-sample/src/*
 cp -r code/* ~/cd-course-sample/
 cd ~/cd-course-sample/
