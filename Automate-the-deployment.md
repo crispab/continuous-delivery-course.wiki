@@ -4,7 +4,7 @@ Deploying an application to a test environment, or any any environment for that 
 
 [Ansible](https://www.ansible.com/) is a tool that will help us to automate the provisioning of run environment as well as the application itself. Ansible is based on text files and a command-line tool. Thus, we can keep these files together with our other source code. Thus, Ansible helps us to fulfill a desirable best practice, to also consider infrastructure as code.
 
-## Add Ansible to Jenkins & add a test environment
+## Add Ansible to Jenkins & add a start a test environment
 
 ```
 cd tools
