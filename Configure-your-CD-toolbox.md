@@ -53,7 +53,7 @@ Finally, copy the contents of id_rsa.pub and add it as an SSH key to your GitLab
 1. Add the repositories `maven-central`, `maven-snapshots`, and `maven-releases`
 
 # Integrate local environment with Nexus
-1. Update your local settings.xml (`~/.m2/repository/settings.xml`) with the new mirror:
+1. Update your local settings.xml (`~/.m2/settings.xml`) with the new mirror:
 
 ```xml
 <mirrors>
