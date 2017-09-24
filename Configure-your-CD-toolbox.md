@@ -13,7 +13,7 @@ In order to build the sample project in Jenkins, you need to do some initial con
 Now, standing in your cloned copy of this project, `continuous-delivery-course`, copy the source code from the tag `1-local-build` to a separate location and push it to the GitLab repository `cd-course-sample`:
 
 ```     
-git checkout tags/1-local-build
+git checkout 1-local-build
 mkdir ~/cd-course-sample/
 rm -rf ~/cd-course-sample/*
 cp -r code/* ~/cd-course-sample/
