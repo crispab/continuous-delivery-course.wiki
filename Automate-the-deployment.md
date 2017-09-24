@@ -11,3 +11,10 @@ docker-compose stop jenkins
 docker-compose build jenkins test
 docker-compose up -d jenkins test
 ``` 
+
+## Deploy sample application to test 
+
+```
+cp -r code/inventories ~/cd-course-sample/
+cd ~/cd-course-sample
+```
