@@ -37,23 +37,11 @@ cd ${WORKSPACE}/inventories/test
 ansible-playbook web.yml -i hosts --extra-vars \
     "version=${RELEASE_VERSION} ansible_ssh_pass=root"
 ```
-2. Save, and click "Build Now". You should now enjoy a successful build and a generated test report.
+2. Save, and click "Build with parameters", setting the RELEASE_VERSION to the latest release (see http://localhost:8081/#browse/search=keyword%3Dcd-course-sample)
 
+3. When completed, verify that the deploy by visiting http://localhost:18090/customers/1
 
-
-
-1. Goto http://localhost:8080/ and create a new freestyle job called "2-deploy-to-test".
-
-
-1. You may now, optionally, install the "Green Balls" plugin as well, since green balls are better than blue ones :-)
-1. Goto job 1-build and, under Build Triggers:
-  * Select "Build when change is pushed to GitLab"
-  * In "Advanced..."
-    * In "Filter branches by name", only allow the branch `master` to trigger a build
-    * Generate a secret token, copy the token, then click on "Save"
-    
-
-## Automate the deployment job
+## Add the deployment job to the build pipeline
 
 ## Conclusion
 
