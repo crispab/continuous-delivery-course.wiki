@@ -34,7 +34,8 @@ In Jenkins:
 * Build step: "Execute shell": 
 ```
 cd ${WORKSPACE}/inventories/test
-ansible-playbook web.yml -i hosts --extra-vars "version=${RELEASE_VERSION} ansible_ssh_pass=root"
+ansible-playbook web.yml -i hosts --extra-vars \
+    "version=${RELEASE_VERSION} ansible_ssh_pass=root"
 ```
 2. Save, and click "Build Now". You should now enjoy a successful build and a generated test report.
 
