@@ -26,6 +26,17 @@ git push origin master
 ```
 
 ## Create a deployment job
+In Jenkins:
+1. Goto http://localhost:8080/ and create a new freestyle job called "2-deploy-to-test".
+
+
+1. You may now, optionally, install the "Green Balls" plugin as well, since green balls are better than blue ones :-)
+1. Goto job 1-build and, under Build Triggers:
+  * Select "Build when change is pushed to GitLab"
+  * In "Advanced..."
+    * In "Filter branches by name", only allow the branch `master` to trigger a build
+    * Generate a secret token, copy the token, then click on "Save"
+    
 
 ## Automate the deployment job
 
