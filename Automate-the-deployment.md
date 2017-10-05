@@ -27,6 +27,20 @@ git push origin master
 
 ## Create a deployment job
 In Jenkins:
+1. Create a new freestyle project, `2-deploy-to-test`, with the following settings:
+* String parameter: `RELEASE_VERSION`
+* Source Code Management: 
+  * Git repo: `ssh://git@gitlab:22/developer/cd-course-sample.git`
+* Build step: "Execute shell": 
+```
+cd ${WORKSPACE}/inventories/test
+ansible-playbook web.yml -i hosts --extra-vars "version=${RELEASE_VERSION} ansible_ssh_pass=root"
+```
+2. Save, and click "Build Now". You should now enjoy a successful build and a generated test report.
+
+
+
+
 1. Goto http://localhost:8080/ and create a new freestyle job called "2-deploy-to-test".
 
 
