@@ -44,6 +44,11 @@ ansible-playbook web.yml -i hosts --extra-vars \
 ## Add the deployment job to the build pipeline
 
 * Parameterized Trigger plugin
+* description setter plugin
+
+## Add a smoke test
+
+* curl + grep
 
 ## Conclusion
 
