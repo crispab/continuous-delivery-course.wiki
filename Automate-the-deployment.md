@@ -2,7 +2,8 @@ Deploying an application to a test environment, or any any environment for that 
 
 # Introducing Ansible
 
-[Ansible](https://www.ansible.com/) is a tool that helps you to configure our infrastructure, deploy our application, and automate tasks in general. The configuration is specified in playbooks, which is ordinary text files. Thus, we can keep these files together with our other source code. Thus, Ansible helps us to fulfill a desirable best practice, to also consider infrastructure as code.
+[Ansible](https://www.ansible.com/) is a tool that helps you to configure our infrastructure, deploy our application, and automate tasks in general. The configuration is defined in text files, so-called playbooks. 
+By adding these playbooks to our code base, we achieve another good best practice, to handle infrastructure as code.
 
 ## Add Ansible to Jenkins and add a start our test environment
 
