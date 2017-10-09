@@ -19,7 +19,7 @@ docker-compose up -d jenkins test
 
 ```
 cd continuous-delivery-course
-git co 
+git checkout 6-automate-deploy
 cp -r code/inventories ~/cd-course-sample/
 cd ~/cd-course-sample
 git add inventories
